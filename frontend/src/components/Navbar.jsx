@@ -46,7 +46,7 @@ const Navbar = () => {
 
           <div className="avatar">
             <div className="w-9 rounded-full">
-              <img src={authUser?.profilePic} alt="User Avatar" rel="noreferrer" />
+              <img src={authUser?.profilePic} alt="User Avatar" rel="noreferrer" onError={(e) => { e.target.src = `https://api.dicebear.com/7.x/initials/svg?seed=${encodeURIComponent(authUser?.fullName || 'User')}`; }} />
             </div>
           </div>
 
